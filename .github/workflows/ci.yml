@@ -43,7 +43,7 @@ jobs:
         with:
           package_json_file: api/package.json
       - name: Instalar o Node 22 com cache
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .nvmrc
           cache: pnpm
@@ -80,7 +80,7 @@ jobs:
         with:
           package_json_file: web/package.json
       - name: Instalar o Node 22 com cache
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .nvmrc
           cache: pnpm
